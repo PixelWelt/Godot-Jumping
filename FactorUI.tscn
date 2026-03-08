@@ -1,0 +1,174 @@
+[gd_scene format=3 uid="uid://6umab0kvuomt"]
+
+[ext_resource type="Script" uid="uid://c5wjnhy31hwmv" path="res://factor_ui.gd" id="1_aj2gh"]
+
+[node name="Control" type="Control" unique_id=1982394976 node_paths=PackedStringArray("jump_time_to_peak_slider", "jump_time_to_peak_spinbox", "jump_time_to_descent_slider", "jump_time_to_descent_spinbox", "jump_height_spinbox", "jump_height_slider", "reset_button")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_aj2gh")
+jump_time_to_peak_slider = NodePath("Controls/jump_time_to_peak_margin/VBoxContainer2/jump_time_to_peak_slider")
+jump_time_to_peak_spinbox = NodePath("Controls/jump_time_to_peak_margin/VBoxContainer2/VBoxContainer/jump_time_to_peak_spinbox")
+jump_time_to_descent_slider = NodePath("Controls/Jump_time_to_descent_margin/Jump_time_to_descent_container/jump_time_to_descent_slider")
+jump_time_to_descent_spinbox = NodePath("Controls/Jump_time_to_descent_margin/Jump_time_to_descent_container/VBoxContainer/jump_time_to_descent_spinbox")
+jump_height_spinbox = NodePath("Controls/jump_height_margin/VBoxContainer/VBoxContainer/jump_height_spinbox")
+jump_height_slider = NodePath("Controls/jump_height_margin/VBoxContainer/jump_height_slider")
+reset_button = NodePath("Controls/Buttons/Resetbutton")
+
+[node name="Controls" type="Panel" parent="." unique_id=1753228272]
+layout_mode = 1
+offset_right = 227.0
+offset_bottom = 400.0
+
+[node name="Jump_time_to_descent_margin" type="MarginContainer" parent="Controls" unique_id=711435286]
+layout_mode = 0
+offset_top = 106.0
+offset_right = 200.0
+offset_bottom = 159.0
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="Jump_time_to_descent_container" type="VBoxContainer" parent="Controls/Jump_time_to_descent_margin" unique_id=182653030]
+layout_mode = 2
+
+[node name="VBoxContainer" type="HBoxContainer" parent="Controls/Jump_time_to_descent_margin/Jump_time_to_descent_container" unique_id=1378036313]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Controls/Jump_time_to_descent_margin/Jump_time_to_descent_container/VBoxContainer" unique_id=659772652]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 0
+text = "time to descent"
+
+[node name="jump_time_to_descent_spinbox" type="SpinBox" parent="Controls/Jump_time_to_descent_margin/Jump_time_to_descent_container/VBoxContainer" unique_id=481297190]
+layout_mode = 2
+size_flags_horizontal = 10
+min_value = 0.01
+max_value = 5.0
+step = 0.01
+value = 5.0
+
+[node name="jump_time_to_descent_slider" type="HSlider" parent="Controls/Jump_time_to_descent_margin/Jump_time_to_descent_container" unique_id=2122761411]
+layout_mode = 2
+min_value = 0.01
+max_value = 5.0
+step = 0.01
+value = 5.0
+allow_greater = true
+allow_lesser = true
+
+[node name="jump_time_to_peak_margin" type="MarginContainer" parent="Controls" unique_id=62447833]
+layout_mode = 1
+offset_top = 53.0
+offset_right = 200.0
+offset_bottom = 106.0
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="Controls/jump_time_to_peak_margin" unique_id=678065344]
+layout_mode = 2
+
+[node name="VBoxContainer" type="HBoxContainer" parent="Controls/jump_time_to_peak_margin/VBoxContainer2" unique_id=1507648253]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Controls/jump_time_to_peak_margin/VBoxContainer2/VBoxContainer" unique_id=136619196]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 0
+text = "time to peak"
+
+[node name="jump_time_to_peak_spinbox" type="SpinBox" parent="Controls/jump_time_to_peak_margin/VBoxContainer2/VBoxContainer" unique_id=951485854]
+layout_mode = 2
+size_flags_vertical = 0
+focus_mode = 2
+min_value = 0.01
+max_value = 5.0
+step = 0.1
+value = 1.01
+
+[node name="jump_time_to_peak_slider" type="HSlider" parent="Controls/jump_time_to_peak_margin/VBoxContainer2" unique_id=83293880]
+layout_mode = 2
+min_value = 0.01
+max_value = 5.0
+step = 0.1
+value = 1.01
+
+[node name="jump_height_margin" type="MarginContainer" parent="Controls" unique_id=1223372679]
+layout_mode = 1
+offset_right = 200.0
+offset_bottom = 48.0
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Controls/jump_height_margin" unique_id=1018480990]
+layout_mode = 2
+
+[node name="VBoxContainer" type="HBoxContainer" parent="Controls/jump_height_margin/VBoxContainer" unique_id=490183046]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Controls/jump_height_margin/VBoxContainer/VBoxContainer" unique_id=1123902753]
+texture_filter = 2
+layout_mode = 2
+size_flags_horizontal = 0
+text = "jump height"
+
+[node name="jump_height_spinbox" type="SpinBox" parent="Controls/jump_height_margin/VBoxContainer/VBoxContainer" unique_id=919531606]
+layout_mode = 2
+size_flags_horizontal = 10
+min_value = 100.0
+max_value = 2000.0
+value = 100.0
+
+[node name="jump_height_slider" type="HSlider" parent="Controls/jump_height_margin/VBoxContainer" unique_id=1770880813]
+layout_mode = 2
+min_value = 100.0
+max_value = 2000.0
+step = 100.0
+value = 100.0
+allow_greater = true
+allow_lesser = true
+
+[node name="HSeparator" type="HSeparator" parent="Controls" unique_id=1670249396]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 1.0
+offset_top = -37.0
+offset_right = 1.0
+offset_bottom = -33.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Buttons" type="MarginContainer" parent="Controls" unique_id=874984822]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -31.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="Resetbutton" type="Button" parent="Controls/Buttons" unique_id=2065368437]
+texture_filter = 1
+layout_mode = 2
+text = "Reset"
+
+[connection signal="value_changed" from="Controls/jump_time_to_peak_margin/VBoxContainer2/VBoxContainer/jump_time_to_peak_spinbox" to="." method="_on_jump_time_to_peak_value_changed"]
+[connection signal="changed" from="Controls/jump_time_to_peak_margin/VBoxContainer2/jump_time_to_peak_slider" to="." method="_on_jump_time_to_peak_slider_changed"]
+[connection signal="value_changed" from="Controls/jump_time_to_peak_margin/VBoxContainer2/jump_time_to_peak_slider" to="." method="_on_jump_time_to_peak_slider_value_changed"]
+[connection signal="pressed" from="Controls/Buttons/Resetbutton" to="." method="_on_resetbutton_pressed"]

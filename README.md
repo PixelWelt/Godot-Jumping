@@ -1,0 +1,2 @@
+# Godot Jumping-Demo
+This repo contains a small modular script for jumping in Godot. For more information on how jumping is implemented and an interactive Demo check out: https://cool-stuff.dev/godot-jumping/

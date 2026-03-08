@@ -1,0 +1,14 @@
+SpinBox
+SpinBox      - Matches the "number" keyword.
+LineEdit
+LineEdit      - Matches the "text" keyword.
+MarginContainer
+Button
+Line2D
+HBoxContainer
+Label
+VBoxContainer
+CanvasLayer
+HSeparator
+HSlider
+Panel

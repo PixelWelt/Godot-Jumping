@@ -1,0 +1,17 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1771882575
+export_presets.cfg::TextFile::-1::1771882575::0::1::::<><><>0<>0<><>::
+FactorUI.tscn::PackedScene::2217870403400077523::1771866029::0::1::::<><><>0<>0<><>::uid://c5wjnhy31hwmv::::res://factor_ui.gd
+factor_ui.gd::GDScript::6924493061418145117::1771866029::0::1::::<>Control<><>0<>0<><>::
+icon.svg::CompressedTexture2D::698350500370383937::1768165499::1768165505::1::::<><><>0<>0<>926e515bcb13df97a45a17eba225ebce<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+player.gd::GDScript::3684415725272928924::1771882094::0::1::::<>CharacterBody2D<><>0<>0<><>::
+Player.tscn::PackedScene::2803511969316676134::1768170055::0::1::::<><><>0<>0<><>::uid://bsq012y5at1gq::::res://player.gd<>uid://b07xs7wnuyymy::::res://Assets/player_2.svg
+world.tscn::PackedScene::1823965793344382737::1771882094::0::1::::<><><>0<>0<><>::uid://b6duoap4i85k0::::res://Assets/bg_space_seamless.png<>uid://d3c5my3glytcn::::res://Assets/tileset-v2.png<>uid://bf7boyan8w7re::::res://Player.tscn<>uid://6umab0kvuomt::::res://FactorUI.tscn
+::res://Assets/::1768165668
+bg_space_seamless.png::CompressedTexture2D::4569707335205998413::1768165624::1768165624::1::::<><><>0<>0<>9fee2a0d23ef4a6796f340dddbb8ff97<>res://.godot/imported/bg_space_seamless.png-872265995f5da4088bb77cf4faf08180.ctex::
+player_2.svg::CompressedTexture2D::4208632213249000752::1768165658::1768165658::1::::<><><>0<>0<>0f693825ccce2501260e4f588c0dab2b<>res://.godot/imported/player_2.svg-2289459f71a5094261cf63728002f38e.ctex::
+tileset-v2.png::CompressedTexture2D::9130522671865386829::1768165667::1768165668::1::::<><><>0<>0<>9520a5de328f66fa7b486167e3f68577<>res://.godot/imported/tileset-v2.png-a69ad8587d899788ed56f5d85085c8cf.ctex::
+::res://build/::1771882574
+Jumping-Demo.apple-touch-icon.png::CompressedTexture2D::8190701079902295968::1771882574::1771882881::1::::<><><>0<>0<>b6d15894f64949648a2fda10e73774b8<>res://.godot/imported/Jumping-Demo.apple-touch-icon.png-2d3f46d9e7e84be2d1df34f97a57e08d.ctex::
+Jumping-Demo.icon.png::CompressedTexture2D::1690574852227442605::1771882574::1771882881::1::::<><><>0<>0<>39c695996ab290d700148a6dda30a75d<>res://.godot/imported/Jumping-Demo.icon.png-da3c21ab6cffd49302a102b8a5abb2a5.ctex::
+Jumping-Demo.png::CompressedTexture2D::6930353444282783063::1771882574::1771882882::1::::<><><>0<>0<>b27e5da39a9f3836af3ffdce12a41a55<>res://.godot/imported/Jumping-Demo.png-f403f36314bdb6623542d4ef5a3ee35d.ctex::
